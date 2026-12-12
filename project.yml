@@ -7,14 +7,16 @@ targets:
   Grabber:
     type: application
     platform: iOS
-    sources: [Grabber]
+    sources:
+      - path: .
+        excludes: [project.yml, README.md, .github, Info.plist]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.grabber
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1"
     info:
-      path: Grabber/Info.plist
+      path: Info.plist
       properties:
         CFBundleDisplayName: Grabber
         UILaunchScreen: {}
